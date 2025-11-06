@@ -17,14 +17,8 @@ Software: 1- Power BI/ 2- Power BI Query / 3- Microsoft Excel
 
 Main Skills: 1- Data Cleaning / 2- ETL / 3- Data Visualization
 
-<img
-  src="/Images/Executive Summary.PNG"
-  alt="Executive Summary"
-  title="Executive Summary"
-  style="display: inline-block; margin: 0 auto; max-width: 300px">
-  
-  <img
-  src="/Images/Product Detail.PNG"
-  alt="Product Detail"
-  title="Product Detail"
-  style="display: inline-block; margin: 0 auto; max-width: 300px">
+<img width="1433" height="801" alt="Executive Summary" src="https://github.com/user-attachments/assets/e5fdff04-9a87-4eab-8d5c-0c480103ca04" />
+<img width="1435" height="802" alt="Customer Detail" src="https://github.com/user-attachments/assets/5b3c8bfe-661f-4807-980a-9acda77dac96" />
+Product Details
+<img width="1432" height="801" alt="Product Detail" src="https://github.com/user-attachments/assets/85453b1f-f276-4740-ac33-101a2657315c" />
+
